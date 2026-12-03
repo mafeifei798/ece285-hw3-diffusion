@@ -1,0 +1,8 @@
+{
+  "split": "test",
+  "images": 522,
+  "epoch": 100,
+  "seed": 286,
+  "fid_ignite_prob1000": 0.05540271566541799,
+  "inception_score": 1.9665625235194313
+}

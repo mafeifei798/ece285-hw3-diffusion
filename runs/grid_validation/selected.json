@@ -1,0 +1,6 @@
+{
+  "epoch": 650,
+  "grid": "leading",
+  "mean_validation_fid": 0.019227122744192315,
+  "test_seed": 289
+}

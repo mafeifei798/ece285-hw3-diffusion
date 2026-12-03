@@ -1,0 +1,122 @@
+[
+  {
+    "epoch": 100,
+    "seed": 286,
+    "step": 999,
+    "images": 32,
+    "signal": 4.928252019453794e-05,
+    "channels": 393216,
+    "above_one": 192803,
+    "below_minus_one": 199513
+  },
+  {
+    "epoch": 100,
+    "seed": 286,
+    "step": 980,
+    "images": 32,
+    "signal": 0.02960623800754547,
+    "channels": 393216,
+    "above_one": 14498,
+    "below_minus_one": 17432
+  },
+  {
+    "epoch": 100,
+    "seed": 287,
+    "step": 999,
+    "images": 32,
+    "signal": 4.928252019453794e-05,
+    "channels": 393216,
+    "above_one": 194844,
+    "below_minus_one": 197542
+  },
+  {
+    "epoch": 100,
+    "seed": 287,
+    "step": 980,
+    "images": 32,
+    "signal": 0.02960623800754547,
+    "channels": 393216,
+    "above_one": 16229,
+    "below_minus_one": 20546
+  },
+  {
+    "epoch": 100,
+    "seed": 288,
+    "step": 999,
+    "images": 32,
+    "signal": 4.928252019453794e-05,
+    "channels": 393216,
+    "above_one": 203927,
+    "below_minus_one": 188484
+  },
+  {
+    "epoch": 100,
+    "seed": 288,
+    "step": 980,
+    "images": 32,
+    "signal": 0.02960623800754547,
+    "channels": 393216,
+    "above_one": 21967,
+    "below_minus_one": 21157
+  },
+  {
+    "epoch": 650,
+    "seed": 286,
+    "step": 999,
+    "images": 32,
+    "signal": 4.928252019453794e-05,
+    "channels": 393216,
+    "above_one": 201096,
+    "below_minus_one": 190257
+  },
+  {
+    "epoch": 650,
+    "seed": 286,
+    "step": 980,
+    "images": 32,
+    "signal": 0.02960623800754547,
+    "channels": 393216,
+    "above_one": 913,
+    "below_minus_one": 251
+  },
+  {
+    "epoch": 650,
+    "seed": 287,
+    "step": 999,
+    "images": 32,
+    "signal": 4.928252019453794e-05,
+    "channels": 393216,
+    "above_one": 213651,
+    "below_minus_one": 178060
+  },
+  {
+    "epoch": 650,
+    "seed": 287,
+    "step": 980,
+    "images": 32,
+    "signal": 0.02960623800754547,
+    "channels": 393216,
+    "above_one": 690,
+    "below_minus_one": 510
+  },
+  {
+    "epoch": 650,
+    "seed": 288,
+    "step": 999,
+    "images": 32,
+    "signal": 4.928252019453794e-05,
+    "channels": 393216,
+    "above_one": 224549,
+    "below_minus_one": 167221
+  },
+  {
+    "epoch": 650,
+    "seed": 288,
+    "step": 980,
+    "images": 32,
+    "signal": 0.02960623800754547,
+    "channels": 393216,
+    "above_one": 2145,
+    "below_minus_one": 886
+  }
+]

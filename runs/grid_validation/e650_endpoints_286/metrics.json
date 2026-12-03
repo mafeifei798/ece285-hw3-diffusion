@@ -1,0 +1,12 @@
+{
+  "split": "val",
+  "images": 513,
+  "epoch": 650,
+  "seed": 286,
+  "near_white": 88,
+  "grid": "endpoints",
+  "sampler": "ddim",
+  "sampling_steps": 50,
+  "fid_ignite_prob1000": 0.05233875727450055,
+  "inception_score": 1.953058064588361
+}
